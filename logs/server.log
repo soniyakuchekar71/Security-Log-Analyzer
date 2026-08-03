@@ -1,0 +1,10 @@
+2026-08-01 10:15:23 INFO User john logged in from 192.168.1.10
+2026-08-01 10:16:01 WARNING Failed login for admin from 103.45.12.8
+2026-08-01 10:16:15 WARNING Failed login for admin from 103.45.12.8
+2026-08-01 10:17:05 ERROR SQL connection failed
+2026-08-01 10:18:30 INFO User alice uploaded report.pdf
+2026-08-01 10:19:12 WARNING Failed login for root from 103.45.12.8
+2026-08-01 10:20:10 INFO User bob logged in from 192.168.1.20
+2026-08-01 10:21:40 ERROR Disk usage exceeded 90%
+2026-08-01 10:22:15 WARNING Failed login for admin from 103.45.12.8
+2026-08-01 10:23:30 INFO User alice downloaded invoice.pdf

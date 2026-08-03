@@ -1,0 +1,11 @@
+Metric,Value
+INFO,4
+WARNING,4
+ERROR,2
+
+User,Failed Login Attempts
+admin,3
+root,1
+
+Suspicious IP,Attempts
+103.45.12.8,4
