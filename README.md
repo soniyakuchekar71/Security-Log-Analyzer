@@ -135,12 +135,10 @@ The application automatically generates a formatted PDF report containing the an
 
 ## 📷 Screenshots
 
-Add screenshots of:
+<img width="1600" height="939" alt="WhatsApp Image 2026-08-03 at 15 49 11" src="https://github.com/user-attachments/assets/d7f7f11a-00b5-44c5-85ba-2d9d447d83cd" />
+<img width="1600" height="935" alt="WhatsApp Image 2026-08-03 at 15 48 22" src="https://github.com/user-attachments/assets/93aa76d2-13e1-4cac-a70c-180027649889" />
+<img width="1600" height="949" alt="WhatsApp Image 2026-08-03 at 15 45 11" src="https://github.com/user-attachments/assets/9306b5c1-ade8-4afa-a50d-85225a082f86" />
 
-- Analyzer running in terminal
-- Generated CSV report
-- Top 10 IP graph
-- PDF report
 
 ---
 
