@@ -1,166 +1,126 @@
-# 🔒 Security Log Analyzer
+# SENTINEL - Security Log Analyzer
 
-A Python-based Security Log Analyzer that processes server and Apache log files to identify suspicious IP addresses, generate security reports, visualize attack patterns, and export the results as CSV and PDF reports.
+A web-based security log analysis tool that processes Apache access logs and server logs to identify suspicious activity, summarize events, and generate downloadable security reports.
 
----
+## Overview
 
-## 📌 Features
+SENTINEL helps developers and system administrators understand activity recorded in log files through an interactive dashboard. Upload a log file, analyze its contents, review security metrics, and export the results as CSV or PDF reports.
 
-- Analyze Server Logs
-- Analyze Apache Logs
-- Detect suspicious IP addresses based on request frequency
-- Generate CSV security reports
-- Generate PDF security reports
-- Visualize Top 10 IP addresses using a bar chart
-- Menu-driven Command Line Interface (CLI)
+## Features
 
----
+- Apache access log analysis
+- Server log analysis with INFO, WARNING, and ERROR classification
+- Identification of high-activity IP addresses
+- Interactive security analytics dashboard
+- Downloadable CSV reports
+- Downloadable PDF reports
+- File validation and 5 MB upload limit
+- In-memory processing of uploaded files
 
-## 🛠️ Technologies Used
+## Tech Stack
 
 - Python
-- Pandas
-- Matplotlib
+- FastAPI
+- HTML5
+- CSS3
+- JavaScript
+- Chart.js
 - ReportLab
+- REST APIs
 
----
+## Supported Log Formats
 
-## 📂 Project Structure
+### Apache Access Logs
 
-```
-Security-Log-Analyzer/
-│
-├── analyzer.py
-├── graph.py
-├── pdf_report.py
-├── README.md
-├── requirements.txt
-│
-├── logs/
-│   ├── server.log
-│   └── apache.log
-│
-├── reports/
-│   ├── security_report.csv
-│   └── Security_Log_Analysis_Report.pdf
-│
-└── screenshots/
-    └── top10_ips.png
-```
+- Total and valid requests
+- Unique IP addresses
+- Top active IP addresses
+- Suspicious IP detection based on request frequency
 
----
+### Server Logs
 
-## 🚀 How to Run
+- INFO events
+- WARNING events
+- ERROR events
+- Unclassified entries
+- Total log entry statistics
 
-### 1. Clone the Repository
+## Getting Started
 
-```bash
-git clone https://github.com/yourusername/Security-Log-Analyzer.git
-cd Security-Log-Analyzer
-```
+### Prerequisites
 
-### 2. Install Dependencies
+- Python 3.11 or later
+- Git
 
-```bash
-pip install -r requirements.txt
-```
+### Installation
 
-### 3. Run the Analyzer
+1. Clone the repository:
 
-```bash
-python analyzer.py
-```
+   ```bash
+   git clone https://github.com/soniyakuchekar71/Security-Log-Analyzer.git
+   ```
 
-Choose:
+2. Navigate to the project:
 
-```
-1. Analyze Server Log
-2. Analyze Apache Log
-```
+   ```bash
+   cd Security-Log-Analyzer
+   ```
 
-### 4. Generate Graph
+3. Create a virtual environment:
 
-```bash
-python graph.py
-```
+   ```bash
+   python -m venv .venv
+   ```
 
-### 5. Generate PDF Report
+4. Activate it on Windows:
 
-```bash
-python pdf_report.py
-```
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
 
----
+5. Install dependencies:
 
-## 📊 Sample Output
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-### Console Output
+6. Start the application:
 
-```
-======== SECURITY REPORT ========
+   ```bash
+   python -m uvicorn app:app --reload
+   ```
 
-INFO     : 4
-WARNING  : 4
-ERROR    : 2
+7. Open http://127.0.0.1:8000 in your browser.
 
-=================================
-```
+## API Endpoints
 
----
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/analyze/apache` | Analyze Apache access logs |
+| POST | `/api/analyze/server` | Analyze server logs |
+| POST | `/api/report/csv` | Generate CSV report |
+| POST | `/api/report/pdf` | Generate PDF report |
 
-## 📁 Generated Reports
+## Use Cases
 
-- `reports/security_report.csv`
-- `reports/Security_Log_Analysis_Report.pdf`
-- `screenshots/top10_ips.png`
+- Reviewing web server traffic
+- Identifying unusually active IP addresses
+- Monitoring server errors and warnings
+- Generating security analysis reports
 
----
+## Future Improvements
 
-## 📈 CSV Report
+- Advanced anomaly detection
+- IP reputation integration
+- Real-time log monitoring
+- Additional log format support
 
-The generated CSV contains:
-
-| IP Address | Number of Requests | Status |
-|------------|--------------------|--------|
-| 66.249.xx.xx | 482 | Suspicious |
-| 46.105.xx.xx | 364 | Suspicious |
-
----
-
-## 📄 PDF Report
-
-The application automatically generates a formatted PDF report containing the analyzed security data.
-
----
-
-## 📷 Screenshots
-
-<img width="1600" height="939" alt="WhatsApp Image 2026-08-03 at 15 49 11" src="https://github.com/user-attachments/assets/d7f7f11a-00b5-44c5-85ba-2d9d447d83cd" />
-<img width="1600" height="935" alt="WhatsApp Image 2026-08-03 at 15 48 22" src="https://github.com/user-attachments/assets/93aa76d2-13e1-4cac-a70c-180027649889" />
-<img width="1600" height="949" alt="WhatsApp Image 2026-08-03 at 15 45 11" src="https://github.com/user-attachments/assets/9306b5c1-ade8-4afa-a50d-85225a082f86" />
-
-
----
-
-## 📚 Learning Outcomes
-
-This project helped me learn:
-
-- File Handling in Python
-- Log File Analysis
-- Data Processing using Pandas
-- Data Visualization using Matplotlib
-- PDF Report Generation using ReportLab
-- CSV File Handling
-- Command Line Interface (CLI)
-- Basic Security Log Analysis
-
----
-
-## 👩‍💻 Author
+## Author
 
 **Soniya Kuchekar**
 
-GitHub: https://github.com/yourusername
+[GitHub Profile](https://github.com/soniyakuchekar71)
 
-LinkedIn: https://www.linkedin.com/in/soniya-kuchekar-404a53289/
+---
+
+Built with Python and FastAPI.
